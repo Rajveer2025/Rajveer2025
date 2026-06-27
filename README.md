@@ -1,6 +1,6 @@
 # Hi, I'm Rajveer Sandhu 👋
 
-QA Engineer with 7+ years of experience in test automation across financial services and digital banking domains.
+QA Engineer with 5+ years of experience in test automation across financial services and digital banking domains.
 
 ---
 
